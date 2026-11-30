@@ -22,23 +22,23 @@
         "smartassert/worker-job-source": "^8.0",
         "smartassert/worker-message-failed-event-bundle": "^4.0",
         "smartassert/yaml-file": "^9.0",
-        "symfony/console": "8.1.*",
-        "symfony/doctrine-messenger": "8.1.*",
-        "symfony/dotenv": "8.1.*",
-        "symfony/finder": "8.1.*",
+        "symfony/console": "8.2.*",
+        "symfony/doctrine-messenger": "8.2.*",
+        "symfony/dotenv": "8.2.*",
+        "symfony/finder": "8.2.*",
         "symfony/flex": "^2",
-        "symfony/framework-bundle": "8.1.*",
-        "symfony/http-client": "8.1.*",
-        "symfony/messenger": "8.1.*",
+        "symfony/framework-bundle": "8.2.*",
+        "symfony/http-client": "8.2.*",
+        "symfony/messenger": "8.2.*",
         "symfony/monolog-bundle": "^4.0",
-        "symfony/process": "8.1.*",
-        "symfony/runtime": "8.1.*",
-        "symfony/security-bundle": "8.1.*",
-        "symfony/serializer": "8.1.*",
-        "symfony/string": "8.1.*",
-        "symfony/uid": "8.1.*",
-        "symfony/webhook": "8.1.*",
-        "symfony/yaml": "8.1.*"
+        "symfony/process": "8.2.*",
+        "symfony/runtime": "8.2.*",
+        "symfony/security-bundle": "8.2.*",
+        "symfony/serializer": "8.2.*",
+        "symfony/string": "8.2.*",
+        "symfony/uid": "8.2.*",
+        "symfony/webhook": "8.2.*",
+        "symfony/yaml": "8.2.*"
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.95",
@@ -55,11 +55,11 @@
         "smartassert/symfony-test-client": "^3.0",
         "smartassert/test-authenticaton-provider-bundle": "^6.0",
         "squizlabs/php_codesniffer": "^4.0",
-        "symfony/browser-kit": "8.1.*",
-        "symfony/expression-language": "8.1.*",
+        "symfony/browser-kit": "8.2.*",
+        "symfony/expression-language": "8.2.*",
         "symfony/maker-bundle": "^1.36",
-        "symfony/phpunit-bridge": "8.1.*",
-        "symfony/psr-http-message-bridge": "8.1.*",
+        "symfony/phpunit-bridge": "8.2.*",
+        "symfony/psr-http-message-bridge": "8.2.*",
         "webignition/object-reflector": "^2.0"
     },
     "config": {
@@ -168,7 +168,7 @@
     "extra": {
         "symfony": {
             "allow-contrib": false,
-            "require": "8.1.*"
+            "require": "8.2.*"
         }
     }
 }
