@@ -14,9 +14,12 @@ abstract class AbstractHealthCheckTest extends AbstractApplicationTest
         self::assertSame('application/json', $response->getHeaderLine('content-type'));
         self::assertJsonStringEqualsJsonString(
             (string) json_encode([
-                'database_connection' => true,
-                'database_entities' => true,
-                'message_queue' => true,
+                'identifier' => 'sources',
+                'status' => [
+                    'database_connection' => true,
+                    'database_entities' => true,
+                    'message_queue' => true,
+                ],
             ]),
             $response->getBody()->getContents()
         );
