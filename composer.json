@@ -31,8 +31,8 @@
         "symfony/http-client": "8.1.*",
         "symfony/messenger": "8.1.*",
         "symfony/monolog-bundle": "^4.0",
-        "symfony/process": "8.1.*",
-        "symfony/runtime": "8.1.*",
+        "symfony/process": "8.2.*",
+        "symfony/runtime": "8.2.*",
         "symfony/security-bundle": "8.1.*",
         "symfony/serializer": "8.1.*",
         "symfony/string": "8.1.*",
@@ -58,8 +58,8 @@
         "symfony/browser-kit": "8.1.*",
         "symfony/expression-language": "8.1.*",
         "symfony/maker-bundle": "^1.36",
-        "symfony/phpunit-bridge": "8.1.*",
-        "symfony/psr-http-message-bridge": "8.1.*",
+        "symfony/phpunit-bridge": "8.2.*",
+        "symfony/psr-http-message-bridge": "8.2.*",
         "webignition/object-reflector": "^2.0"
     },
     "config": {
