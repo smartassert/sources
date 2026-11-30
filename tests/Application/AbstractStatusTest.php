@@ -14,7 +14,10 @@ abstract class AbstractStatusTest extends AbstractApplicationTest
         self::assertSame('application/json', $response->getHeaderLine('content-type'));
         self::assertJsonStringEqualsJsonString(
             (string) json_encode([
-                'ready' => $this->getExpectedReadyValue(),
+                'identifier' => 'sources',
+                'status' => [
+                    'ready' => $this->getExpectedReadyValue(),
+                ],
             ]),
             $response->getBody()->getContents()
         );
